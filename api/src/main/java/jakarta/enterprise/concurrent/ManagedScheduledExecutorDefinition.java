@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2021,2025 Contributors to the Eclipse Foundation
+ * Copyright (c) 2021,2026 Contributors to the Eclipse Foundation
  *
  * This program and the accompanying materials are made available under the
  * terms of the Eclipse Public License v. 2.0, which is available at
@@ -204,14 +204,9 @@ public @interface ManagedScheduledExecutorDefinition {
      */
     int maxAsync() default -1;
 
-    // TODO switch the link below back to
-    //      {@link Thread#isVirtual() virtual} threads
-    //      instead of
-    //      virtual {@link Thread threads}
-    //      once this project compiles against Java SE 21 again.
     /**
      * <p>Indicates whether this executor is requested to
-     * create virtual {@link Thread threads}
+     * create {@link Thread#isVirtual() virtual} threads
      * for tasks that do not run inline.
      * Virtual threads are discussed in the {@link Thread} JavaDoc
      * under the section that is titled <i><b>Virtual threads</b></i>.</p>
