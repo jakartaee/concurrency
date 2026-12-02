@@ -1,7 +1,7 @@
 = Jakarta Concurrency TCK Reference Guide
 :author: Kyle Aure
 :email: cu-dev@eclipse.org
-:revnumber: v1.2
+:revnumber: v1.3
 :toc:
 :sectnums:
 
@@ -70,10 +70,12 @@ Other useful information and links can be found on the eclipse.org project home 
 
 == Major TCK Changes
 
-This version of the {APILongName} TCK introduces two major changes to the TCK:
+This version of the {APILongName} TCK introduces the following major changes to the TCK:
 
-1. We change the official execution of the standalone TCK from Ant to Maven. Though the TCK has long been built with Maven and we even have included execution or "runner" Maven modules, our official documentation described an Ant-based execution.  This updated version of the TCK Reference Guide details the requirements and procedures for performing an official Maven-based execution of this TCK.
-1. We changed from using a proprietary "Test Harness" framework to deploy and test applications on Jakarta EE Platforms, to using the open source Arquillian test framework.  
+1. We changed the official execution of the standalone TCK from Ant to Maven. Though the TCK has long been built with Maven and we even have included execution or "runner" Maven modules, our official documentation described an Ant-based execution.  This updated version of the TCK Reference Guide details the requirements and procedures for performing an official Maven-based execution of this TCK.
+1. We changed from using a proprietary "Test Harness" framework to deploy and test applications on Jakarta EE Platforms, to using the open source Arquillian test framework.
+1. The tests are written for and run with {TCKTestPlatform} (JUnit 5) and the Arquillian JUnit 5 integration.
+1. We added tests for the `@Lock` (`ee.jakarta.tck.concurrent.api.Lock`) and `@Schedule` (`ee.jakarta.tck.concurrent.api.Schedule`) annotations.
 
 == What Tests Must I Pass To Certify Compatibility? 
 
@@ -194,7 +196,7 @@ This section is dedicated to listing example runners for other implementations t
 
 Below are links to projects where the {APIShortName} TCK is being used and run successfully: 
 
-* **Open Liberty**: https://github.com/OpenLiberty/open-liberty/tree/release/dev/io.openliberty.jakarta.concurrency.3.0_fat_tck
+* **Open Liberty**: https://github.com/OpenLiberty/open-liberty/tree/release/dev/io.openliberty.jakarta.concurrency.3.2_fat_tck
 
 == Set up a TCK runner project
 
