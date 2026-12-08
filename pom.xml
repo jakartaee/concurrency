@@ -351,6 +351,7 @@
                 </executions>
                 <configuration>
                     <excludes>**/module-info.java,${checkstyle.excludes}</excludes>
+                    <resourceExcludes>**/target/**</resourceExcludes>
                     <logViolationsToConsole>true</logViolationsToConsole>
                     <consoleOutput>true</consoleOutput>
                     <configLocation>api/etc/config/checkstyle.xml</configLocation>
